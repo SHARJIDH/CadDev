@@ -1,10 +1,10 @@
-# DesignForge - AI-Powered CAD & Interior Design Platform
+﻿# DesignForge - AI-Powered CAD & Interior Design Platform
 
 DesignForge is a cutting-edge AI-powered platform that revolutionizes architectural and interior design. Create stunning CAD models, design beautiful interiors, and collaborate with your team using advanced AI assistance. Share your designs publicly with clients and stakeholders effortlessly.
 
 ---
 
-## 🌟 What is DesignForge?
+## ðŸŒŸ What is DesignForge?
 
 DesignForge empowers architects, interior designers, and creative professionals to:
 - **Generate CAD models** from text descriptions using AI
@@ -18,7 +18,7 @@ DesignForge empowers architects, interior designers, and creative professionals 
 
 ---
 
-## 🚀 Key Features
+## ðŸš€ Key Features
 
 - **AI-Powered CAD Generation:** Describe your vision and let AI generate professional CAD models instantly
 - **Interior Design Studio:** Create, visualize, and refine interior spaces with AI suggestions (fresh or from existing models)
@@ -37,7 +37,7 @@ DesignForge empowers architects, interior designers, and creative professionals 
 - **Dark Mode:** Full dark/light theme toggle across all pages
 - **Walkthrough Viewer:** Explore designs with an immersive walkthrough experience
 
-## 🏗️ Architecture
+## ðŸ—ï¸ Architecture
 
 ### System Architecture
 ![System Architecture](./System-Architecture-Dark.png)
@@ -51,7 +51,7 @@ DesignForge empowers architects, interior designers, and creative professionals 
 ### Database Schema
 ![Database Schema](./Database-Schema-Dark.png)
 
-## 🛠 Tech Stack
+## ðŸ›  Tech Stack
 
 - **Framework:** Next.js 15.2+ with TypeScript
 - **Frontend:** React 19 with TypeScript, Tailwind CSS
@@ -68,7 +68,7 @@ DesignForge empowers architects, interior designers, and creative professionals 
 - **Theming:** next-themes (dark/light mode)
 - **Deployment Ready:** Vercel-optimized
 
-## 🚦 Getting Started
+## ðŸš¦ Getting Started
 
 ### Prerequisites
 
@@ -133,11 +133,11 @@ npm run dev
 
 6. Visit [http://localhost:3000](http://localhost:3000)
 
-### 📋 Setup Documentation
+### ðŸ“‹ Setup Documentation
 
 For detailed setup instructions, see [SETUP.md](./SETUP.md)
 
-## ⚙️ Configuration
+## âš™ï¸ Configuration
 
 ### Environment Setup
 
@@ -170,130 +170,130 @@ Explore the source code structure:
 - `types/` - TypeScript type definitions
 - `prisma/` - Database schema and migrations
 
-## 📂 Project Structure
+## ðŸ“‚ Project Structure
 
 ```
-├── app/                              # Next.js app router and pages
-│   ├── page.tsx                      # Landing page
-│   ├── layout.tsx                    # Root layout with providers
-│   ├── globals.css                   # Global styles
-│   ├── dashboard/                    # User dashboard
-│   ├── projects/                     # Projects listing
-│   ├── project/[id]/                 # Shared project viewer
-│   │   └── public/                   # Public sharing page
-│   ├── cad-generator/                # CAD design workspace
-│   ├── interior-designer/            # Interior design studio
-│   ├── ar-viewer/                    # AR visualization
-│   ├── team/                         # Team management
-│   ├── settings/                     # User settings
-│   ├── analytics/                    # Usage analytics
-│   ├── sign-in/                      # Clerk sign-in page
-│   ├── sign-up/                      # Clerk sign-up page
-│   ├── cad-test/                     # CAD testing sandbox
-│   ├── invite/
-│   │   └── [token]/                  # Invitation acceptance (by token)
-│   └── api/                          # API routes
-│       ├── projects/                 # Project CRUD & sub-resources
-│       │   └── [id]/
-│       │       ├── messages/         # Conversation messages
-│       │       ├── versions/         # Version snapshots
-│       │       ├── activities/       # Activity feed
-│       │       ├── invite/           # Team invitations
-│       │       └── public/           # Public project access
-│       ├── cad-generator/            # CAD generation endpoint
-│       ├── cad-generator-stream/     # Streaming CAD generation
-│       ├── cad-refine/               # Model refinement
-│       ├── interior-design/          # Interior design generation
-│       ├── multimodal-processor/     # Image/audio processing
-│       ├── speech-to-text/           # Voice input processing
-│       ├── ar-session/               # AR session management
-│       ├── invite/                   # Invitation handling
-│       └── users/                    # User profile sync (Clerk webhook)
-├── components/                       # Reusable React components
-│   ├── ui/                           # Shadcn UI components (~60 files)
-│   ├── navbar.tsx                    # Navigation bar
-│   ├── layout-shell.tsx              # App shell layout
-│   ├── cad-model-viewer.tsx          # 3D model viewer (Three.js)
-│   ├── floor-plan-2d.tsx             # 2D floor plan views
-│   ├── visualization-3d.tsx          # 3D visualization component
-│   ├── design-canvas.tsx             # Design workspace canvas
-│   ├── design-controls.tsx           # Design control panel
-│   ├── design-history.tsx            # Design version history
-│   ├── input-panel.tsx               # Multi-modal input panel
-│   ├── generation-progress.tsx       # Generation progress indicator
-│   ├── save-project-modal.tsx        # Save project dialog (state-preserving)
-│   ├── create-project-dialog.tsx     # New project creation
-│   ├── invite-member-dialog.tsx      # Team invite dialog
-│   ├── project-header.tsx            # Project page header
-│   ├── project-members-list.tsx      # Project team members
-│   ├── activity-feed.tsx             # Project activity feed
-│   ├── cost-estimator.tsx            # Cost breakdown calculator
-│   ├── code-compliance-checker.tsx   # Building code checker
-│   ├── export-button.tsx             # Multi-format export
-│   ├── ar-qr-code.tsx               # AR QR code generator
-│   ├── view-mode-toggle.tsx          # 3D/2D view switcher
-│   ├── ai-suggestions.tsx            # AI design suggestions
-│   ├── agent-feedback.tsx            # Agent feedback display
-│   ├── enhanced-room-overview.tsx    # Detailed room overview
-│   ├── cad-prompt-examples.tsx       # Prompt example suggestions
-│   ├── conversation-history.tsx      # Chat history panel
-│   ├── refinement-panel.tsx          # Design refinement controls
-│   ├── walkthrough-viewer-simple-v2.tsx  # Walkthrough experience
-│   ├── voice-input.tsx               # Voice input component
-│   ├── multimodal-input.tsx          # Multi-modal input handler
-│   ├── theme-provider.tsx            # Dark/light mode provider
-│   ├── mode-toggle.tsx               # Theme toggle button
-│   ├── clerk-provider-wrapper.tsx    # Clerk auth provider wrapper
-│   ├── sign-up-form.tsx              # Custom sign-up form
-│   └── providers.tsx                 # App-level providers
-├── hooks/                            # Custom React hooks
-│   ├── use-project.ts               # Single project data & actions
-│   ├── use-projects.ts              # Project listing & CRUD
-│   ├── use-current-model.ts         # Persistent model state
-│   ├── use-presence.ts              # Real-time presence
-│   ├── use-user-profile.ts          # User profile data
-│   ├── use-mobile.tsx               # Mobile detection
-│   └── use-toast.ts                 # Toast notifications
-├── lib/                              # Utilities and helpers
-│   ├── prisma.ts                     # Prisma client
-│   ├── supabase.ts                   # Supabase client
-│   ├── store.tsx                     # State management (localStorage)
-│   ├── utils.ts                      # Helper functions
-│   ├── audio-utils.ts               # Audio processing utilities
-│   ├── thumbnail-utils.ts           # Project thumbnail generation
-│   └── email-service.ts             # Email sending service
-├── services/                         # Business logic and AI agents
-│   ├── agent-orchestrator.ts         # Multi-agent coordination
-│   ├── streaming-orchestrator.ts     # Streaming generation pipeline
-│   ├── llm-service.ts               # Language model integration
-│   ├── azure-service.ts             # Azure Cognitive Services
-│   ├── multimodal-processor.ts       # Image/audio processing
-│   ├── export-service.ts            # Design export formats
-│   └── agents/                       # Individual AI agents
-│       ├── base-agent.ts            # Base agent class
-│       ├── agent-config.ts          # Agent configuration
-│       ├── interpreter-agent.ts     # Prompt interpretation
-│       ├── designer-agent.ts        # Design generation
-│       └── renderer-agent.ts        # Rendering pipeline
-├── types/                            # TypeScript type definitions
-│   ├── database.ts                   # Database model types
-│   ├── generation.ts                 # Generation pipeline types
-│   └── model-viewer.d.ts            # Three.js type declarations
-├── prisma/                           # Database schema
-│   ├── schema.prisma                 # Prisma data model
-│   └── migrations/                   # Database migrations
-├── middleware.ts                      # Next.js middleware (Clerk auth)
-├── next.config.mjs                    # Next.js configuration
-├── tailwind.config.ts                 # Tailwind CSS configuration
-├── tsconfig.json                      # TypeScript configuration
-├── components.json                    # Shadcn UI configuration
-├── vercel.json                        # Vercel deployment settings
-├── postcss.config.mjs                 # PostCSS configuration
-├── public/                           # Static assets
-└── styles/                           # Global CSS and Tailwind config
+â”œâ”€â”€ app/                              # Next.js app router and pages
+â”‚   â”œâ”€â”€ page.tsx                      # Landing page
+â”‚   â”œâ”€â”€ layout.tsx                    # Root layout with providers
+â”‚   â”œâ”€â”€ globals.css                   # Global styles
+â”‚   â”œâ”€â”€ dashboard/                    # User dashboard
+â”‚   â”œâ”€â”€ projects/                     # Projects listing
+â”‚   â”œâ”€â”€ project/[id]/                 # Shared project viewer
+â”‚   â”‚   â””â”€â”€ public/                   # Public sharing page
+â”‚   â”œâ”€â”€ cad-generator/                # CAD design workspace
+â”‚   â”œâ”€â”€ interior-designer/            # Interior design studio
+â”‚   â”œâ”€â”€ ar-viewer/                    # AR visualization
+â”‚   â”œâ”€â”€ team/                         # Team management
+â”‚   â”œâ”€â”€ settings/                     # User settings
+â”‚   â”œâ”€â”€ analytics/                    # Usage analytics
+â”‚   â”œâ”€â”€ sign-in/                      # Clerk sign-in page
+â”‚   â”œâ”€â”€ sign-up/                      # Clerk sign-up page
+â”‚   â”œâ”€â”€ cad-test/                     # CAD testing sandbox
+â”‚   â”œâ”€â”€ invite/
+â”‚   â”‚   â””â”€â”€ [token]/                  # Invitation acceptance (by token)
+â”‚   â””â”€â”€ api/                          # API routes
+â”‚       â”œâ”€â”€ projects/                 # Project CRUD & sub-resources
+â”‚       â”‚   â””â”€â”€ [id]/
+â”‚       â”‚       â”œâ”€â”€ messages/         # Conversation messages
+â”‚       â”‚       â”œâ”€â”€ versions/         # Version snapshots
+â”‚       â”‚       â”œâ”€â”€ activities/       # Activity feed
+â”‚       â”‚       â”œâ”€â”€ invite/           # Team invitations
+â”‚       â”‚       â””â”€â”€ public/           # Public project access
+â”‚       â”œâ”€â”€ cad-generator/            # CAD generation endpoint
+â”‚       â”œâ”€â”€ cad-generator-stream/     # Streaming CAD generation
+â”‚       â”œâ”€â”€ cad-refine/               # Model refinement
+â”‚       â”œâ”€â”€ interior-design/          # Interior design generation
+â”‚       â”œâ”€â”€ multimodal-processor/     # Image/audio processing
+â”‚       â”œâ”€â”€ speech-to-text/           # Voice input processing
+â”‚       â”œâ”€â”€ ar-session/               # AR session management
+â”‚       â”œâ”€â”€ invite/                   # Invitation handling
+â”‚       â””â”€â”€ users/                    # User profile sync (Clerk webhook)
+â”œâ”€â”€ components/                       # Reusable React components
+â”‚   â”œâ”€â”€ ui/                           # Shadcn UI components (~60 files)
+â”‚   â”œâ”€â”€ navbar.tsx                    # Navigation bar
+â”‚   â”œâ”€â”€ layout-shell.tsx              # App shell layout
+â”‚   â”œâ”€â”€ cad-model-viewer.tsx          # 3D model viewer (Three.js)
+â”‚   â”œâ”€â”€ floor-plan-2d.tsx             # 2D floor plan views
+â”‚   â”œâ”€â”€ visualization-3d.tsx          # 3D visualization component
+â”‚   â”œâ”€â”€ design-canvas.tsx             # Design workspace canvas
+â”‚   â”œâ”€â”€ design-controls.tsx           # Design control panel
+â”‚   â”œâ”€â”€ design-history.tsx            # Design version history
+â”‚   â”œâ”€â”€ input-panel.tsx               # Multi-modal input panel
+â”‚   â”œâ”€â”€ generation-progress.tsx       # Generation progress indicator
+â”‚   â”œâ”€â”€ save-project-modal.tsx        # Save project dialog (state-preserving)
+â”‚   â”œâ”€â”€ create-project-dialog.tsx     # New project creation
+â”‚   â”œâ”€â”€ invite-member-dialog.tsx      # Team invite dialog
+â”‚   â”œâ”€â”€ project-header.tsx            # Project page header
+â”‚   â”œâ”€â”€ project-members-list.tsx      # Project team members
+â”‚   â”œâ”€â”€ activity-feed.tsx             # Project activity feed
+â”‚   â”œâ”€â”€ cost-estimator.tsx            # Cost breakdown calculator
+â”‚   â”œâ”€â”€ code-compliance-checker.tsx   # Building code checker
+â”‚   â”œâ”€â”€ export-button.tsx             # Multi-format export
+â”‚   â”œâ”€â”€ ar-qr-code.tsx               # AR QR code generator
+â”‚   â”œâ”€â”€ view-mode-toggle.tsx          # 3D/2D view switcher
+â”‚   â”œâ”€â”€ ai-suggestions.tsx            # AI design suggestions
+â”‚   â”œâ”€â”€ agent-feedback.tsx            # Agent feedback display
+â”‚   â”œâ”€â”€ enhanced-room-overview.tsx    # Detailed room overview
+â”‚   â”œâ”€â”€ cad-prompt-examples.tsx       # Prompt example suggestions
+â”‚   â”œâ”€â”€ conversation-history.tsx      # Chat history panel
+â”‚   â”œâ”€â”€ refinement-panel.tsx          # Design refinement controls
+â”‚   â”œâ”€â”€ walkthrough-viewer-simple-v2.tsx  # Walkthrough experience
+â”‚   â”œâ”€â”€ voice-input.tsx               # Voice input component
+â”‚   â”œâ”€â”€ multimodal-input.tsx          # Multi-modal input handler
+â”‚   â”œâ”€â”€ theme-provider.tsx            # Dark/light mode provider
+â”‚   â”œâ”€â”€ mode-toggle.tsx               # Theme toggle button
+â”‚   â”œâ”€â”€ clerk-provider-wrapper.tsx    # Clerk auth provider wrapper
+â”‚   â”œâ”€â”€ sign-up-form.tsx              # Custom sign-up form
+â”‚   â””â”€â”€ providers.tsx                 # App-level providers
+â”œâ”€â”€ hooks/                            # Custom React hooks
+â”‚   â”œâ”€â”€ use-project.ts               # Single project data & actions
+â”‚   â”œâ”€â”€ use-projects.ts              # Project listing & CRUD
+â”‚   â”œâ”€â”€ use-current-model.ts         # Persistent model state
+â”‚   â”œâ”€â”€ use-presence.ts              # Real-time presence
+â”‚   â”œâ”€â”€ use-user-profile.ts          # User profile data
+â”‚   â”œâ”€â”€ use-mobile.tsx               # Mobile detection
+â”‚   â””â”€â”€ use-toast.ts                 # Toast notifications
+â”œâ”€â”€ lib/                              # Utilities and helpers
+â”‚   â”œâ”€â”€ prisma.ts                     # Prisma client
+â”‚   â”œâ”€â”€ supabase.ts                   # Supabase client
+â”‚   â”œâ”€â”€ store.tsx                     # State management (localStorage)
+â”‚   â”œâ”€â”€ utils.ts                      # Helper functions
+â”‚   â”œâ”€â”€ audio-utils.ts               # Audio processing utilities
+â”‚   â”œâ”€â”€ thumbnail-utils.ts           # Project thumbnail generation
+â”‚   â””â”€â”€ email-service.ts             # Email sending service
+â”œâ”€â”€ services/                         # Business logic and AI agents
+â”‚   â”œâ”€â”€ agent-orchestrator.ts         # Multi-agent coordination
+â”‚   â”œâ”€â”€ streaming-orchestrator.ts     # Streaming generation pipeline
+â”‚   â”œâ”€â”€ llm-service.ts               # Language model integration
+â”‚   â”œâ”€â”€ azure-service.ts             # Azure Cognitive Services
+â”‚   â”œâ”€â”€ multimodal-processor.ts       # Image/audio processing
+â”‚   â”œâ”€â”€ export-service.ts            # Design export formats
+â”‚   â””â”€â”€ agents/                       # Individual AI agents
+â”‚       â”œâ”€â”€ base-agent.ts            # Base agent class
+â”‚       â”œâ”€â”€ agent-config.ts          # Agent configuration
+â”‚       â”œâ”€â”€ interpreter-agent.ts     # Prompt interpretation
+â”‚       â”œâ”€â”€ designer-agent.ts        # Design generation
+â”‚       â””â”€â”€ renderer-agent.ts        # Rendering pipeline
+â”œâ”€â”€ types/                            # TypeScript type definitions
+â”‚   â”œâ”€â”€ database.ts                   # Database model types
+â”‚   â”œâ”€â”€ generation.ts                 # Generation pipeline types
+â”‚   â””â”€â”€ model-viewer.d.ts            # Three.js type declarations
+â”œâ”€â”€ prisma/                           # Database schema
+â”‚   â”œâ”€â”€ schema.prisma                 # Prisma data model
+â”‚   â””â”€â”€ migrations/                   # Database migrations
+â”œâ”€â”€ middleware.ts                      # Next.js middleware (Clerk auth)
+â”œâ”€â”€ next.config.mjs                    # Next.js configuration
+â”œâ”€â”€ tailwind.config.ts                 # Tailwind CSS configuration
+â”œâ”€â”€ tsconfig.json                      # TypeScript configuration
+â”œâ”€â”€ components.json                    # Shadcn UI configuration
+â”œâ”€â”€ vercel.json                        # Vercel deployment settings
+â”œâ”€â”€ postcss.config.mjs                 # PostCSS configuration
+â”œâ”€â”€ public/                           # Static assets
+â””â”€â”€ styles/                           # Global CSS and Tailwind config
 ```
 
-## 📃 Main Pages
+## ðŸ“ƒ Main Pages
 
 | Page | Path | Description |
 |------|------|-------------|
@@ -311,7 +311,7 @@ Explore the source code structure:
 | Sign Up | `/sign-up` | Clerk registration page |
 | Invite | `/invite/[token]` | Team invitation acceptance |
 
-## 🌳 Development Workflow
+## ðŸŒ³ Development Workflow
 
 ### Running Locally
 
@@ -365,7 +365,7 @@ git push origin feature/your-feature-name
 # Open a pull request on GitHub
 ```
 
-## 🚀 Deployment
+## ðŸš€ Deployment
 
 ### Deploy to Vercel (Recommended)
 
@@ -394,7 +394,7 @@ For other hosting providers, ensure:
 - Build command: `npm run build`
 - Start command: `npm start`
 
-## 📚 Additional Resources
+## ðŸ“š Additional Resources
 
 - [SETUP.md](./SETUP.md) - Detailed setup guide
 - [QUICKSTART.md](./QUICKSTART.md) - Quick start guide
@@ -403,7 +403,7 @@ For other hosting providers, ensure:
 - [DATABASE_FIX.md](./DATABASE_FIX.md) - Database troubleshooting
 - [VERCEL_DEPLOYMENT.md](./VERCEL_DEPLOYMENT.md) - Vercel deployment guide
 
-## 🤝 Contributing
+## ðŸ¤ Contributing
 
 We welcome contributions! Please:
 
@@ -416,7 +416,7 @@ We welcome contributions! Please:
 
 For major changes, please open an issue first to discuss your ideas.
 
-## 🙋 Support
+## ðŸ™‹ Support
 
 - Open an issue on GitHub for bug reports
 - Start a discussion for feature requests
@@ -424,8 +424,6 @@ For major changes, please open an issue first to discuss your ideas.
 
 ---
 
-**Built with ❤️ for designers and architects**
+**Built with â¤ï¸ for designers and architects**
 
-Made with Next.js, Tailwind CSS, and AI magic ✨
-#   C a d D e v  
- 
+Made with Next.js, Tailwind CSS, and AI magic âœ¨
