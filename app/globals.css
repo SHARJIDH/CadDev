@@ -1,0 +1,285 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  /* ===== LIGHT MODE ===== */
+  :root {
+    /* Warm cream background */
+    --background: 40 100% 99%;       /* #FFFDF9 */
+    --foreground: 220 13% 18%;       /* #1F2937 */
+
+    /* Card/Surface - Pure white */
+    --card: 0 0% 100%;               /* #FFFFFF */
+    --card-foreground: 220 13% 18%;  /* #1F2937 */
+
+    /* Popover */
+    --popover: 0 0% 100%;            /* #FFFFFF */
+    --popover-foreground: 220 13% 18%;
+
+    /* Primary - Orange */
+    --primary: 25 95% 53%;           /* #F97316 */
+    --primary-foreground: 0 0% 100%; /* White text on orange */
+
+    /* Secondary - Amber */
+    --secondary: 30 100% 73%;        /* #FDBA74 */
+    --secondary-foreground: 220 13% 18%;
+
+    /* Muted backgrounds - Light warm */
+    --muted: 30 100% 96%;            /* #FFEDD5 - Peach */
+    --muted-foreground: 220 9% 46%;  /* #6B7280 */
+
+    /* Accent - Peach */
+    --accent: 30 100% 96%;           /* #FFEDD5 */
+    --accent-foreground: 220 13% 18%;
+
+    /* Destructive - Orange-red */
+    --destructive: 0 72% 51%;        /* Red with orange warmth */
+    --destructive-foreground: 0 0% 100%;
+
+    /* Borders - Warm orange */
+    --border: 30 98% 84%;            /* #FED7AA */
+    --input: 30 98% 84%;             /* #FED7AA */
+
+    /* Focus ring - Orange */
+    --ring: 25 95% 53%;              /* #F97316 */
+
+    /* Rounded corners */
+    --radius: 0.75rem;
+  }
+
+  /* ===== DARK MODE ===== */
+  .dark {
+    /* Deep warm brown-black background */
+    --background: 20 30% 5%;         /* #0F0A07 */
+    --foreground: 210 20% 98%;       /* #F9FAFB */
+
+    /* Card/Surface - Dark warm brown */
+    --card: 20 25% 8%;               /* #1A120D */
+    --card-foreground: 210 20% 98%; /* #F9FAFB */
+
+    /* Popover */
+    --popover: 20 25% 8%;            /* #1A120D */
+    --popover-foreground: 210 20% 98%;
+
+    /* Primary - Bright Orange */
+    --primary: 27 97% 61%;           /* #FB923C */
+    --primary-foreground: 20 30% 5%; /* Dark text on orange */
+
+    /* Secondary - Amber */
+    --secondary: 30 100% 73%;        /* #FDBA74 */
+    --secondary-foreground: 20 30% 5%;
+
+    /* Muted backgrounds - Deep orange-brown */
+    --muted: 20 40% 15%;             /* #3A1F0F - Deep Orange-Brown */
+    --muted-foreground: 220 9% 84%;  /* #D1D5DB */
+
+    /* Accent - Deep orange-brown */
+    --accent: 20 40% 15%;            /* #3A1F0F */
+    --accent-foreground: 210 20% 98%;
+
+    /* Destructive */
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
+
+    /* Borders - Warm brown */
+    --border: 20 33% 17%;            /* #3F2A1A */
+    --input: 20 33% 17%;             /* #3F2A1A */
+
+    /* Focus ring - Bright orange */
+    --ring: 27 97% 61%;              /* #FB923C */
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground transition-colors duration-300;
+  }
+}
+
+/* ===== Aceternity UI Animations ===== */
+
+/* Spotlight */
+@keyframes spotlight {
+  0% {
+    opacity: 0;
+    transform: translate(-72%, -62%) scale(0.5);
+  }
+
+  100% {
+    opacity: 1;
+    transform: translate(-50%, -40%) scale(1);
+  }
+}
+
+/* Meteor animation */
+@keyframes meteor {
+  0% {
+    transform: rotate(215deg) translateX(0);
+    opacity: 1;
+  }
+
+  70% {
+    opacity: 1;
+  }
+
+  100% {
+    transform: rotate(215deg) translateX(-500px);
+    opacity: 0;
+  }
+}
+
+/* Shimmer for moving border */
+@keyframes shimmer {
+  from {
+    background-position: 0 0;
+  }
+
+  to {
+    background-position: -200% 0;
+  }
+}
+
+/* Aurora gradient animation */
+@keyframes aurora {
+
+  0%,
+  100% {
+    background-position: 50% 50%, 50% 50%;
+  }
+
+  25% {
+    background-position: 0% 50%, 100% 50%;
+  }
+
+  50% {
+    background-position: 100% 50%, 0% 50%;
+  }
+
+  75% {
+    background-position: 50% 0%, 50% 100%;
+  }
+}
+
+/* Sparkle animation */
+@keyframes sparkle {
+
+  0%,
+  100% {
+    opacity: 0;
+    transform: scale(0);
+  }
+
+  50% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* Glow pulse */
+@keyframes glow-pulse {
+
+  0%,
+  100% {
+    opacity: 0.4;
+  }
+
+  50% {
+    opacity: 0.8;
+  }
+}
+
+/* Float animation */
+@keyframes float {
+
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+/* Slide up fade */
+@keyframes slide-up-fade {
+  0% {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Background gradient move */
+@keyframes gradient-move {
+
+  0%,
+  100% {
+    background-position: 0% 50%;
+  }
+
+  50% {
+    background-position: 100% 50%;
+  }
+}
+
+/* Utility classes */
+.animate-meteor {
+  animation: meteor 5s linear infinite;
+}
+
+.animate-spotlight {
+  animation: spotlight 2s ease 0.75s 1 forwards;
+}
+
+.animate-shimmer {
+  animation: shimmer 2s linear infinite;
+}
+
+.animate-aurora {
+  animation: aurora 15s ease infinite;
+}
+
+.animate-sparkle {
+  animation: sparkle 2s ease-in-out infinite;
+}
+
+.animate-glow-pulse {
+  animation: glow-pulse 2s ease-in-out infinite;
+}
+
+.animate-float {
+  animation: float 3s ease-in-out infinite;
+}
+
+.animate-slide-up {
+  animation: slide-up-fade 0.5s ease-out forwards;
+}
+
+.animate-gradient {
+  animation: gradient-move 5s ease infinite;
+  background-size: 200% 200%;
+}
+
+/* Grid background patterns */
+.bg-grid-white\/10 {
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32' width='32' height='32' fill='none' stroke='rgb(255 255 255 / 0.1)'%3e%3cpath d='M0 .5H31.5V32'/%3e%3c/svg%3e");
+}
+
+.bg-grid-purple\/5 {
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32' width='32' height='32' fill='none' stroke='rgb(147 51 234 / 0.05)'%3e%3cpath d='M0 .5H31.5V32'/%3e%3c/svg%3e");
+}
+
+.bg-dot-purple\/10 {
+  background-image: radial-gradient(rgb(147 51 234 / 0.1) 1px, transparent 1px);
+  background-size: 16px 16px;
+}
